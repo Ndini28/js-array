@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="ex2.css">
+    <title>Document</title>
+    <style>
+    #bb2{
+    box-shadow: peachpuff 2px;
+
+     }
+
+
+
+
+
+
+
+
+    </style>
+</head>
+<body>
+    <button id= "bb2",background-color: whitesmoke;"><h3 id="bb" style="font-family:Arial, Helvetica, sans-serif;">CLICK MEEEEE</h3></button> 
+    <p>click the button above</p>
+     
+    
+
+    <script>
+     let element1 = document.getElementById('bb')
+     element1.style.color = "pink";
+     element1.addEventListener("click", function(){
+       
+        let currentColor = element1.style.color;
+        if(currentColor === "pink"){
+                 element1.style.color = "crimson";
+        }
+        else if(currentColor ==="crimson"){
+                 element1.style.color = "beige";
+        }
+        else if( currentColor === "beige"){
+                element1.style.color = "palevioletred";
+        } else { 
+                element1.style.color = "pink";
+        }
+       });
+       </script>
+      
+
+<!-- <script>
+  let element1 = document.getElementById('bb');
+  element1.style.color = "pink"; // Set the starting color properly
+
+  element1.addEventListener("click", function() {
+    let currentColor = element1.style.color;
+
+    if (currentColor === "pink") {
+      element1.style.color = "crimson";
+    } else if (currentColor === "crimson") {
+      element1.style.color = "beige";
+    } else if (currentColor === "beige") {
+      element1.style.color = "palevioletred"; // fixed typo here
+    } else {
+      element1.style.color = "pink"; // cycle back to start
+    }
+  });
+</script> -->
+
+
+
+</body>
+</html>
